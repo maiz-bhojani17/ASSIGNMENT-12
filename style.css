@@ -1,0 +1,1112 @@
+
+/* FIRST PAGE */
+*{
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+
+.header{
+  background-color: rgb(58, 56, 56);
+  padding: 0.5em 1em;
+  justify-content: space-between;
+  display: flex;
+  height: 28px;
+  align-items: center;
+}
+
+img{
+ width: 35px;
+ height: 35px;
+ background-color: rgb(58, 56, 56);
+ border-radius: 100%;
+}
+
+.nav{
+  background-color:rgb(58, 56, 56);
+  padding: 0.5em 1em;
+  display: flex;
+  list-style: none;
+  gap: 2.5em;
+  font-weight: lighter;
+}
+
+a{
+  font-size: x-small;
+  padding: 4px 8px;
+  color: white;
+  text-decoration: none;
+}
+
+a:hover{
+  background-color: orangered;
+  color: white;
+}
+
+.head{
+  align-items: center;
+  font-size: larger;
+  color: white;
+  background-color: black;
+}
+
+.h-1{
+  background-color: black;
+
+}
+
+.img-1{
+  height: 475px;
+  width: 1065px;
+  border-radius: 0;
+  background-color: black;
+}
+
+p{
+  margin: 0;
+  text-align: center;
+  font-size:large;
+  font-weight: lighter;
+}
+
+h1{
+  margin: 0;
+  text-align: center;
+  padding: 0.5em;
+}
+
+
+.btn-1{
+  border-radius: 20px;
+  padding: 10px 20px;
+  border: none;
+  background-color: rgb(108, 108, 245);
+  color: white;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.button{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  padding: 1em;
+}
+
+.btn-2{
+  display: flex;
+  background-color: rgb(108, 108, 245);
+  color:white;
+  border-radius: 20px;
+  padding: 10px 20px;
+  align-items: center;
+  justify-content: center;
+  border: none;
+}
+
+.sec-para{
+  align-items: center;
+  font-weight: bolder;
+  padding: 1.5em;
+  font-size: xx-large;
+}
+
+.learn{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  padding: 0.5em;
+}
+
+.abc{
+  background-color: rgb(91, 91, 240);
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 10px 20px;
+}
+
+.def{
+  background-color: rgb(91, 91, 240);
+  color: white;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  padding: 10px 20px;
+}
+
+.iPhone-Air{
+  background-color: white;
+  border-radius: 0%;
+  height: 475px;
+  width: 1065px;
+}
+
+.iPad-air-1{
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  font-size: xx-large;
+  font-weight: bolder;
+  color: rgb(46, 46, 246);
+}
+
+.take{
+  font-weight: bolder;
+  font-size:xx-large;
+  text-align: left;
+}
+
+.iPad-air{
+  border-radius: 0%;
+  height: 450px;
+  width: 900px;
+}
+
+.text{
+  font-size: xx-small;
+  font-weight: 100;
+  text-align: left;
+}
+
+.text-1{
+  background-color: rgb(226, 220, 220);
+  font-size: xx-small;
+  font-weight: 100;
+  padding-left: 25em;
+  padding-right: 25em;
+  padding: 1em;
+  text-align: left;
+}
+
+footer{
+  font-size: x-small;
+  font-weight: lighter;
+  font-family: sans-serif;
+  text-align: center;
+  padding-bottom: 2em;
+}
+
+video{
+  width: 100%;
+  height: 650px;
+}
+
+/* SECOND PAGE */
+
+.container{
+  background-color: rgb(58, 56, 56);
+  padding: 0.5em 1em;
+  justify-content: space-between;
+  display: flex;
+  align-items: center;
+  height: 28px;
+}
+
+.lg{
+  border-radius: 100%;
+  height: 35px;
+  width: 35px;
+}
+
+.link{
+  background-color: rgb(58, 56, 56);
+  padding: 0.5em 1em;
+  display: flex;
+  list-style: none;
+  gap: 2.5em;
+  font-weight: lighter;
+}
+
+a{
+  font-size: x-small;
+  padding: 4px 8px;
+  color: white;
+  text-decoration: none;
+}
+
+.i{
+  text-align: left;
+  padding-left: 1em;
+  display: flex;
+  font-weight: bolder;
+  font-size: 50px;
+  padding: 2em;
+  background-color: rgb(178, 223, 238);
+}
+
+.design{
+  background-color: black;
+  color: orangered;
+  font-weight: bolder;
+  font-size: larger;
+  font-family: sans-serif;
+  padding: 1em;
+}
+
+.uni{
+  background-color: black;
+  color: white;
+  font-size: 50px;
+  font-weight: bolder;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0.5em;
+}
+
+.intro{
+  background-color: black;
+  color: rgb(125, 122, 122);
+  font-size: medium;
+  font-weight: bolder;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0.5em;
+}
+
+.orange-iphone{
+  border-radius: 0%;
+  height: 475px;
+  width: 100%;
+}
+
+.explore{
+  font-weight: bolder;
+  font-size: xx-large;
+  text-align: left;
+  display: flex;
+  padding: 2em;
+  background-color: rgb(178, 223, 238);
+}
+
+.three-iphone{
+  
+  align-items: center;
+  display: flex;
+  margin: 0;
+  justify-content: space-between;
+  padding: 3em;
+}
+
+.one-iphone{
+  border-radius: 20px;
+  display: flex;
+  width: 250px;
+  height: 300px;
+  justify-content: space-between;
+}
+
+.sec-iphone{
+  border-radius: 20px;
+  display: flex;
+  width: 250px;
+  height: 300px;
+  justify-content: space-between;
+}
+
+.third-iphone{
+  justify-content: space-between;
+  border-radius: 20px;
+  display: flex;
+  width: 250px;
+  height: 300px
+}
+
+
+
+.sides{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 5em;
+  padding-right: 5em;
+  font-weight: bolder;
+  font-size: x-large;
+  font-family: sans-serif;
+}
+
+.sides-2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 8em;
+  padding-right: 8em;
+  font-family: sans-serif;
+  
+}
+
+.sides-3{
+  font-weight: lighter;
+  font-size: small;
+  font-family: sans-serif;
+  margin-top: 1em;
+}
+
+.ipad-8{
+  display: flex;
+  justify-content: space-between;
+}
+
+.ipad-9{
+  display: flex;
+  font-size: small;
+  font-weight: bolder;
+  padding-left: 7em;
+  padding-right: 6em;
+  margin-top: 1em;
+}
+
+/* Third page */
+
+.head-ipad{
+  margin: 0;
+  text-align: left;
+  font-size: 60px;
+  font-family: sans-serif;
+  font-weight: bolder;
+  padding: 1em;
+}
+
+.ipad-image{
+  align-items: center;
+  justify-content: space-around;
+  display: flex;;
+}
+
+.ipad-1{
+  border-radius: 20px;
+  display: flex;
+  width: 275px;
+  height: 350px;
+  justify-content: space-between;
+}
+
+.ipad-2{
+  display: flex;
+  width: 275px;
+  height: 350px;
+  justify-content: space-between;
+  border-radius: 20px;
+}
+
+.ipad-3{
+  border-radius: 20px;
+  display: flex;
+  width: 275px;
+  height: 350px;
+  justify-content: space-between;
+}
+
+.ipad-side{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 5em;
+  font-weight: bolder;
+  font-size: larger;
+  font-family: sans-serif;
+  margin-top: 2em;
+}
+
+.left{
+  padding-right: 2em;
+}
+
+.right{
+  padding-left: 5em;
+}
+
+.ipad-4{
+  display: flex;
+  justify-content: space-between;
+  padding: 1em;
+}
+
+.ipad-5{
+  font-size: small;
+  font-weight: lighter;
+  padding-right: 1em;
+}
+
+.ipad-6{
+  display: flex;
+  justify-content: space-between;
+}
+
+.ipad-7{
+  font-size: small;
+  font-weight: bolder;
+  padding-left: 2em;
+  padding-right: 2em;
+  padding-bottom: 3em;
+}
+
+.dos{
+  padding-left: 4em;
+  font-size: medium;
+  font-weight: 50px;
+  display: flex;
+}
+
+.Everyday{
+  display: flex;
+  justify-content: left;
+  padding-left: 2em;
+  text-align: left;
+}
+.touch-1{
+  color: rgb(100, 97, 97);
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0.5em;
+  align-items: center;
+  margin-top: 4em;
+}
+
+.touch{
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-family: sans-serif;
+  text-align: center;
+  color: rgb(100, 97, 97);
+  font-size: large;
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+b{
+  color: black;
+  font-weight: bold;
+  font-family: sans-serif;
+  font-size: large;
+}
+
+.library{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 900px;
+  height: 475px;
+  padding-left: 4em;
+}
+
+.library-1{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 1050px;
+  height: 500px;
+}
+
+.multi{
+  color: rgb(100, 97, 97);
+  font-family: sans-serif;
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0.5em;
+  align-items: center;
+  margin-top: 4em;
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+.multi-1{
+  color: rgb(100, 97, 97);
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  margin-top: 4em;
+  font-family: sans-serif;
+  margin: 1em;
+}
+
+.m{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 900px;
+  height: 475px;
+  padding-left: 4em;
+}
+
+.m-1{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 1050px;
+  height: 500px;
+}
+
+.over{
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  padding: 0.5em;
+  align-items: center;
+  margin-top: 4em;
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+.over-1{
+  color: rgb(100, 97, 97);
+  font-size: large;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  margin-top: 4em;
+  font-family: sans-serif;
+  margin: 1em;
+}
+
+.hand{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 900px;
+  height: 475px;
+  padding-left: 4em;
+}
+
+.hand-1{
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  width: 1050px;
+  height: 500px;
+}
+
+span{
+  margin: 0.5em;
+}
+
+/* Fourth page */
+
+.apple{
+  display: flex;
+  font-size: 60px;
+  font-weight: bolder;
+  margin-top: 0.5em;
+  padding-left: 1em;
+}
+
+.watch{
+  display: flex;
+ justify-content: space-between;
+ padding-left: 4em;
+ padding-right: 4em;
+ padding-bottom: 2em;
+}
+
+.watch-1{
+  display: flex;
+  border-radius: 25px;
+  width: 250px;
+  height: 300px;
+}
+
+.watch-2{
+  display: flex;
+  justify-content: space-between;
+}
+
+.watch-3{
+  font-family: sans-serif;
+  font-size: larger;
+  padding-left: 4em;
+  padding-right: 4.5em;
+}
+
+.watch-4{
+  display: flex;
+  justify-content: space-between;
+}
+
+.watch-5{
+  display: flex;
+  font-family: sans-serif;
+  font-size: smaller;
+  font-weight: lighter;
+  padding-top: 1em;
+  padding-left: 4.5em;
+  padding-right: 7em;
+  padding-bottom: 1em;
+}
+
+.watch-6{
+  display: flex;
+  justify-content: space-between;
+}
+
+.watch-7{
+  font-family: sans-serif;
+  font-size: small;
+  font-weight: bolder;
+  padding-left: 4em;
+  padding-right: 4em;
+ padding-bottom: 1em;
+}
+
+.watch-8{
+  display: flex;
+  font-size: 40px;
+  font-weight: bolder;
+  margin-top: 0.5em;
+  padding-left: 2em;
+}
+
+.time{
+  font-family: sans-serif;
+  display: flex;
+  justify-content:space-between;
+  padding-right: 10em;
+  padding-bottom: 2em;
+}
+
+.time-1{
+  font-family: sans-serif;
+  font-weight: bolder;
+  font-size: x-large;
+  padding-left: 5em;
+}
+
+.time-2{
+  padding-left: 9em;
+  font-family: sans-serif;
+  font-size: smaller;
+  font-weight: lighter;
+  padding-top: 1em;
+  text-align: left;
+}
+
+.bands{
+  border-radius: 0;
+  height: 400px;
+  width: 500px;
+}
+
+/* Five page */
+
+.goggle{
+  display: flex;
+  background-color: white;
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+.goggle-1{
+  background-color: white;
+  border-radius: 0;
+  height: 500px;
+  width: 100%;
+}
+
+.Vision{
+  text-align: left;
+  font-size: 50px;
+  font-weight: bolder;
+  padding-left: 1em;
+}
+
+.M5{
+  font-size: large;
+  font-weight: bolder;
+  color:rgb(23, 23, 23);
+  text-align: left;
+  padding-left:  2em;
+}
+
+
+.Vision-1{
+  text-align: center;
+  align-items: center;
+}
+
+.Vision-2{
+  font-size: 35px;
+  font-weight: bolder;
+  color: rgb(25, 24, 24);
+  padding-bottom: 1em;
+}
+
+.Vision-3{
+  text-align: left;
+  color: rgb(49, 48, 48);
+  padding-left: 5em;
+  font-weight: bold;
+  font-size: large;
+  padding-bottom: 2em;
+}
+
+.ph{
+  text-align: center;
+  align-items: center;
+  font-size: larger;
+  font-weight: bolder;
+}
+
+.be{
+  text-align: center;
+  align-items: center;
+  font-size: 50px;
+  font-weight: bolder;
+  padding: 0;
+  padding-bottom: 2.5em;
+}
+
+.more{
+  text-align: center;
+  align-items: center;
+  font-weight: bolder;
+  font-size: larger;
+  background-color: black;
+  color: white;
+}
+
+.the{
+  text-align: center;
+  align-items: center;
+  font-weight: bolder;
+  font-size: larger;
+  background-color: black;
+  color: white;
+  padding: 1.5em;
+}
+
+.black-1{
+  display: flex;
+  padding: 5em;
+  background-color: black;
+  padding-left: 10em;
+  padding-right: 10em;
+}
+
+.black{
+  display: flex;
+  height: 500px;
+  width: 100%;
+  border-radius: 0;
+}
+
+
+@media(max-width: 360px){
+}
+
+
+
+@media (max-width: 400px){
+
+  /* first page */
+
+  .header{
+    width: 100%;
+  }
+
+  .img{
+    width: 100%;
+  }
+
+  .nav{
+    width: 100%;
+  }
+
+  .a{
+    width: 100%;
+  }
+
+  .a:hover{
+    width: 100%;
+  }
+
+  .head{
+    width: 100%;
+  }
+
+  .h-1{
+    width: 100%
+  }
+
+  .img-1{
+    width: 100%;
+  }
+
+  .p{
+    width: 100%
+  }
+
+  .h1{
+    width: 100%;
+  }
+
+  .btn-1{
+    width: 100%;
+  }
+
+  .button{
+    width: 100%;
+  }
+
+  .btn-2{
+    width: 100%;
+  }
+
+  .sec-para{
+    width: 100%;
+  }
+
+  .learn{
+    width: 100%;
+  }
+
+  .abc{
+    width: 100%;
+  }
+
+  .def{
+    width: 100%;
+  }
+
+  .iPhone-Air{
+    width: 100%;
+  }
+
+  .iPad-air-1{
+    width: 100%;
+  }
+
+  .take{
+    width: 100%;
+  }
+
+  .iPad-air{
+    width: 100%;
+  }
+
+  .text{
+    width: 100%;
+  }
+
+  .text-1{
+    width: 100%
+  }
+
+  footer{
+    width: 100%;
+  }
+
+  video{
+    width: 100%;
+  }
+
+  .ph{
+    width: 100%;
+  }
+
+  .be{
+    width: 100%;
+  }
+
+  .more{
+    width: 100%;
+  }
+
+  .the{
+    width: 100%;
+  }
+
+  br{
+    width: 100%;
+  }
+
+  /* second page */
+
+  .orange-iphone{
+    width: 100%;
+  }
+
+  .explore{
+    width: 100%;
+  }
+
+  .sides{
+    width: 100%;
+  }
+
+  .sides-2{
+    width: 100%;
+  }
+
+  .sides-3{
+    width: 100%;
+  }
+
+  .ipad-8{
+    width: 100%;
+  }
+
+  .ipad-9{
+    width: 100%;
+  }
+
+  /* third page */
+
+  .ipad-side{
+    width: 100%;
+  }
+
+  .right{
+    width: 100%;
+  }
+
+  .left{
+    width: 100%;
+  }
+
+  .ipad-4{
+    width: 100%;
+  }
+
+  .ipad-5{
+    width: 100%;
+  }
+
+  .ipad-6{
+    width: 100%;
+  }
+
+  .ipad-7{
+    width: 100%;
+  }
+  
+  .dos{
+    width: 100%;
+  }
+
+  .Everyday{
+    width: 100%;
+  }
+
+  .touch{
+    width: 100%;
+  }
+
+  .touch-1{
+    width: 100%;
+  }
+
+  .library{
+    width: 100%;
+  }
+
+  .multi{
+    width: 100%;
+  }
+
+  .multi-1{
+    width: 100%;
+  }
+
+  .m{
+    width: 100%;
+  }
+
+  .over{
+    width: 100%;
+  }
+
+  .over-1{
+    width: 100%;
+  }
+
+  .hand{
+    width: 100%;
+  }
+
+  /* fourth page */
+
+  .watch{
+    width: 100%;
+  }
+
+  .watch-1{
+    width: 100%;
+  }
+
+  .watch-2{
+    width: 100%;
+  }
+
+  .watch-3{
+    width: 100%;
+  }
+
+  .watch-4{
+    width: 100%;
+  }
+
+  .watch-5{
+    width: 100%;
+  }
+
+  .watch-6{
+    width: 100%;
+  }
+
+  .watch-7{
+    width: 100%;
+  }
+
+  .time{
+    width: 100%;
+  }
+
+  .time-1{
+    width: 100%;
+  }
+
+  .time-2{
+    width: 100%;
+  }
+
+  .bands{
+    width: 100%;
+  }
+
+
+  /* five page */
+
+  .goggle{
+    width: 100%;
+  }
+
+  .goggle-1{
+    width: 100%;
+  }
+
+}
